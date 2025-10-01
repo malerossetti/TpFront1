@@ -1,0 +1,464 @@
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    background-color: #1bc3ff;
+    text-align: center;
+    font-family: "Patrick Hand", cursive;
+}
+
+/* ------------------------------------------- */
+/* NAVBAR */
+/* ------------------------------------------- */
+
+header {
+    top: 0;
+    position: fixed;
+    /* Ajustado: altura más adaptable para desktop y móvil */
+    height: auto; 
+    padding: 10px 0; /* Agregamos padding vertical */
+    width: 100%;
+    z-index: 1000;
+    background-color: #ffffff;
+    display: flex; /* Usamos flex para alinear logo y navegación */
+    justify-content: space-around; /* Distribuye espacio */
+    align-items: center; /* Centra verticalmente */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Sombra sutil */
+}
+
+header img {
+    /* Ajustamos el tamaño del logo para ser más manejable en la cabecera */
+    width: 80px; 
+    height: 80px;
+}
+
+.navbar {
+    display: flex; /* Para poner los ítems de navegación en línea */
+    /* justify-content: space-around;  Comentado, lo gestionamos en el header */
+    list-style: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 0;
+    margin: 0;
+}
+
+.navbar li {
+    padding: 0 15px; /* Espaciado entre los links */
+}
+
+ul li a {
+    text-decoration: none;
+    color: inherit;
+    font-weight: 500;
+}
+
+ul li a:hover {
+    text-decoration: none;
+    color: white;
+    background-color: #69d1ff;
+    padding: 5px 10px; /* Padding para que el hover sea visible */
+    border-radius: 5px; /* Bordes redondeados para el hover */
+    transition: background-color 0.3s ease;
+}
+
+ul li a:active {
+    text-decoration: none;
+    color: #69d1ff;
+}
+
+/* BOTON PARA DESCUENTOS */
+
+.image-container { padding: 60px 0px;}
+
+.cta-container {
+    position: relative;
+    top: 45%; 
+    left: 10%; 
+    width: 40%;
+    text-align: left;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: #ff5733;
+    border-radius: 5px;
+
+}
+
+.cta-container h3 {
+    font-size: 1.5em;
+    margin-bottom: 5px;
+}
+
+.email-form {
+    display: flex;
+    justify-content: left;
+}
+
+.email-form input[type="email"] {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    outline: none;
+    margin-right: 10px;
+    width: 250px;
+}
+
+.email-form button {
+    padding: 10px 20px;
+    background-color: #b0e4ff;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.email-form button:hover {
+    background-color: #0d8ccc;
+}
+
+/* CARDS DE PRODUCTOS */
+
+ #hache3productos {
+    background-color: #ffffff;
+    border-end-end-radius: 5%;
+
+}
+
+
+#productos {
+    padding-top: 20px;
+    padding-bottom: 10px;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap; 
+    justify-content: center;
+}
+
+.product-card {
+    background-color: #ffffff;
+    border: 2px solid #1bc3ff; 
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.product-card:hover {
+    transform: translateY(-10px); 
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.product-card img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.product-card h3 {
+    font-size: 1.2em;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.product-card .price {
+    font-size: 1.5em;
+    color: #1bc3ff;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.product-card .add-to-cart {
+    background-color: #1bc3ff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s ease;
+}
+
+.product-card .add-to-cart:hover {
+    background-color: #0d8ccc;
+}
+
+/* GALERIA */
+
+#galeria {
+    padding: 40px 20px;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+#galeria > p { 
+    margin-bottom: 30px;
+    font-size: 1.1em;
+    color: #555;
+}
+
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: 1fr; 
+    gap: 30px; 
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+.gallery-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+
+.gallery-card img {
+    width: 100%;
+    height: 300px; 
+    object-fit: cover; 
+    border-radius: 8px;
+    margin-bottom: 15px;
+   
+}
+
+.gallery-card h5 {
+    font-size: 1.4em;
+    color: #1bc3ff;
+    margin: 5px 0;
+}
+
+.gallery-card p {
+    font-size: 1em;
+    color: #777;
+    margin: 0;
+}
+
+@media (min-width: 600px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr); 
+        gap: 25px;
+    }
+}
+
+@media (min-width: 992px) {
+    .gallery-grid {
+        grid-template-columns: repeat(3, 1fr); 
+        gap: 20px;
+    }
+
+    .gallery-card img {
+        height: 250px; 
+    }
+}
+
+/* SECCION DE TIPS */
+
+#tips {
+    padding: 20px;
+     display: flex; 
+  flex-direction: row; 
+  justify-content: space-around;
+  align-items: flex-start;
+  background-color: #ffffff;
+  text-align: center;
+ }
+ #tips h1 { align-items: center;}
+ #tipazo{ justify-content: center;
+ align-self: center;
+padding-top: 30px;}
+
+.card {
+    position: relative;
+    width: 300px;
+    height: 400px;    
+}
+
+.card div {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backface-visibility: hidden;
+    transition: 1s;
+    flex-wrap: nowrap;
+}
+
+.card .front {
+    background: #0056b3;
+    transform: perspective(500px) rotateY(0deg);
+}
+
+.card .back {
+    background: #ffffff;
+    transform: perspective(500px) rotateY(180deg);
+}
+
+
+.card:hover .front {
+   
+    transform: perspective(500px) rotateY(180deg);
+}
+
+.card:hover .back {
+   
+    transform: perspective(500px) rotateY(360deg);
+}
+
+.card div h1 {
+    font-size: 50px;
+    color: white;
+}
+.card div h2 {
+    font-size: 15px;
+    color: black;
+}
+
+/* FORMULARIO */
+
+.contact-wrapper {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    
+    /* CAMBIO CLAVE: Hace el contenedor angosto y lo centra */
+    width: 90%; 
+    max-width: 500px; /* Límite de ancho para que no sea muy grande en desktop */
+    margin: 0 auto; /* Centra el bloque horizontalmente */
+    
+    align-self: center; /* Esto ya estaba, pero no es necesario con margin: auto */
+}
+
+.contact-wrapper h2 {
+    color: #1bc3ff; 
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2em;
+    border-bottom: 2px solid #1bc3ff;
+    padding-bottom: 10px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+
+/* CAMBIO CLAVE: Selector con la nueva clase en lugar de [type="..."] */
+.contact-form .form-input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+}
+
+/* CAMBIO CLAVE: Selector para el foco (usando la nueva clase y textarea) */
+.contact-form .form-input:focus {
+    border-color: #007bff; 
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    margin-top: -10px; 
+}
+
+.checkbox-group input[type="checkbox"] {
+    margin-right: 10px;
+    transform: scale(1.2);
+}
+
+.checkbox-group label {
+    font-weight: normal;
+    margin-bottom: 0;
+}
+
+
+.button-group {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+    gap: 15px;
+}
+
+.submit-btn, .reset-btn {
+    width: 50%; 
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.submit-btn {
+    background-color: #007bff;
+    color: white;
+}
+
+.submit-btn:hover {
+    background-color: #0056b3;
+}
+
+
+.reset-btn {
+    background-color: #1bc3ff; 
+    color: white;
+}
+
+.reset-btn:hover {
+    background-color: #69d1ff;
+}
+
+/* FOOTER */
+
+footer{ display: flex;
+gap: 15px;}
+
+footer ul li { list-style: none;}
+
+footer a { list-style: none;
+text-decoration: none;
+color: inherit;}
+
+footer a:hover { list-style: none;
+text-decoration: none;
+color: white;}
+
+footer p { margin:0;
+padding:0;}
+
+
+.columnas {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #eee;
+}
