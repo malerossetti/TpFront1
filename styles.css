@@ -333,13 +333,11 @@ padding-top: 30px;}
     padding: 40px;
     border-radius: 10px;
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
-    
-    /* CAMBIO CLAVE: Hace el contenedor angosto y lo centra */
     width: 90%; 
     max-width: 500px; /* Límite de ancho para que no sea muy grande en desktop */
     margin: 0 auto; /* Centra el bloque horizontalmente */
     
-    align-self: center; /* Esto ya estaba, pero no es necesario con margin: auto */
+    align-self: center; 
 }
 
 .contact-wrapper h2 {
@@ -363,7 +361,6 @@ padding-top: 30px;}
 }
 
 
-/* CAMBIO CLAVE: Selector con la nueva clase en lugar de [type="..."] */
 .contact-form .form-input {
     width: 100%;
     padding: 12px;
@@ -373,7 +370,6 @@ padding-top: 30px;}
     transition: border-color 0.3s ease;
 }
 
-/* CAMBIO CLAVE: Selector para el foco (usando la nueva clase y textarea) */
 .contact-form .form-input:focus {
     border-color: #007bff; 
     outline: none;
@@ -440,7 +436,7 @@ padding-top: 30px;}
 
 /* FOOTER */
 
-footer{ display: flex;
+footer{ flex: 1;
 gap: 15px;}
 
 footer ul li { list-style: none;}
@@ -456,9 +452,3 @@ color: white;}
 footer p { margin:0;
 padding:0;}
 
-
-.columnas {
-    flex: 1;
-    padding: 10px;
-    border: 1px solid #eee;
-}
